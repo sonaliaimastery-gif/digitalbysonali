@@ -394,3 +394,12 @@ details p{color:var(--muted);margin:0 0 16px}
 /* Nov 12: mobile menu wraps to two rows so all 7 items fit (no sideways scroll) */
 .nav-mob-in{flex-wrap:wrap;justify-content:center;overflow-x:visible;row-gap:2px}
 .nav-mob a{font-size:.8rem;padding:6px 9px}
+
+/* Dec 17: New Year Offer pricing styles */
+.pk-offer{border:2px solid var(--gold);box-shadow:0 12px 30px rgba(74,13,27,.12)}
+.badge-offer{background:var(--maroon);color:var(--gold2);border:1px solid var(--gold)}
+.price-old{font-family:var(--sans);font-size:1.15rem;font-weight:600;color:var(--muted);text-decoration:line-through;text-decoration-thickness:2px;margin-right:6px;opacity:.8}
+.pk>p.offer-end{flex:0 0 auto;margin:-4px 0 14px;font-size:.84rem;font-weight:600;color:var(--maroon2);background:#fbf1dc;border:1px solid #e7d09c;border-radius:10px;padding:6px 10px}
+.offer-tag{display:inline-block;margin-bottom:4px;background:var(--maroon);color:var(--gold2);font-size:.7rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;padding:3px 10px;border-radius:999px}
+.price-old-inline{color:var(--muted);text-decoration:line-through;text-decoration-thickness:1.5px;margin-right:4px;opacity:.8}
+.offer-end-inline{display:block;margin-top:4px;font-size:.82rem;font-weight:600;color:var(--maroon2)}
