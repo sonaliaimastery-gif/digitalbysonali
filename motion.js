@@ -3,6 +3,7 @@
   var d=document,root=d.documentElement;window.__mo=1;
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   var top=d.querySelector('.top');
+  if(top&&!top.querySelector('.offer-bar')){var ob=d.createElement('a');ob.className='offer-bar';ob.href="https://wa.me/919176874430?text=Hi%20Sonali%2C%20I%20saw%20your%20New%20Year%20Offer%20for%20the%20Creatives%20Package%20%2815%20creatives%20at%20%E2%82%B92%2C027%29%20on%20your%20website%20and%20I%27m%20interested%20in%20this%20package%21";ob.target='_blank';ob.rel='noopener';ob.innerHTML='<span class="offer-live" aria-hidden="true"></span><span class="offer-bar-txt"><strong>New Year Offer Live:</strong> 15 Creatives <del>₹2,999</del> <strong>₹2,027</strong> · Ends 31 Dec, 11:59 PM</span><span class="offer-bar-cta">Claim on WhatsApp →</span>';top.insertBefore(ob,top.firstChild);}
   function onScroll(){if(top)top.classList.toggle('scrolled',(window.scrollY||0)>8)}
   addEventListener('scroll',onScroll,{passive:true});onScroll();
   if(reduce||!('IntersectionObserver' in window)){root.classList.remove('mo');return}
